@@ -1,0 +1,21 @@
+# "i := 0 ; while i do i := 1 end ; if i then j := 2 end" (compila).
+# if/while/do/then/end saem do lexico como id e viram PR na tabela de simbolos.
+<i,id>
+<:=,:=>
+<0,num>
+<;,;>
+<while,id>
+<i,id>
+<do,id>
+<i,id>
+<:=,:=>
+<1,num>
+<end,id>
+<;,;>
+<if,id>
+<i,id>
+<then,id>
+<j,id>
+<:=,:=>
+<2,num>
+<end,id>

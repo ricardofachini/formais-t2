@@ -1,0 +1,12 @@
+# "[ x ; 10 ; [ y ; z ] ]" - lista com uma sublista aninhada (compila).
+<[,[>
+<x,id>
+<;,;>
+<10,num>
+<;,;>
+<[,[>
+<y,id>
+<;,;>
+<z,id>
+<],]>
+<],]>

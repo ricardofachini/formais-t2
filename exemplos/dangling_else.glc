@@ -1,0 +1,10 @@
+# Gramatica do "dangling else" (else pendente) - exemplo classico de
+# gramatica AMBIGUA que NAO e SLR. Serve para mostrar a deteccao de
+# conflitos: ao gerar, o framework acusa um conflito shift/reduce no
+# simbolo 'else' (estado em que ja se reduziu "if E then C" mas ainda
+# pode vir um "else"). Palavras reservadas: if then else.
+# Use:  python main.py gerar exemplos/dangling_else.glc
+C ::= if E then C
+C ::= if E then C else C
+C ::= id := num
+E ::= id

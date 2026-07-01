@@ -1,0 +1,5 @@
+# "[ x ; ]" - separador ';' antes de fechar o colchete (erro sintatico).
+<[,[>
+<x,id>
+<;,;>
+<],]>

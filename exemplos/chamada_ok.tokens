@@ -1,0 +1,9 @@
+# "soma ( a ; b ; c )" - chamada com tres argumentos (compila).
+<soma,id>
+<(,(>
+<a,id>
+<;,;>
+<b,id>
+<;,;>
+<c,id>
+<),)>

@@ -1,0 +1,6 @@
+# Listas aninhadas com colchetes (recursao e aninhamento).
+# Terminais: [ ] ; id num     Nao-terminais: S L E
+# Exemplo de sentenca: [ x ; 10 ; [ y ; z ] ]
+S ::= [ L ]
+L ::= L ; E | E
+E ::= id | num | S

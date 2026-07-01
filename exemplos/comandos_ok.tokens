@@ -1,0 +1,14 @@
+# Tokens para "begin x := y + z ; w := q end".
+# begin/end saem do lexico como <begin,id>/<end,id> e sao reclassificados
+# como palavras reservadas (PR) pela tabela de simbolos; x,y,z,w,q viram id.
+<begin,id>
+<x,id>
+<:=,:=>
+<y,id>
+<+,+>
+<z,id>
+<;,;>
+<w,id>
+<:=,:=>
+<q,id>
+<end,id>

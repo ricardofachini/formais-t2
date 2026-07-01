@@ -1,0 +1,8 @@
+# Lista de tokens (saida do analisador lexico do trabalho 1) para "x + y * z".
+# Cada linha: <lexema,categoria>. Os identificadores entram na tabela de
+# simbolos; +, *, (, ) tem a categoria igual ao terminal da gramatica.
+<x,id>
+<+,+>
+<y,id>
+<*,*>
+<z,id>

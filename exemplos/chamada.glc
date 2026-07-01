@@ -1,0 +1,6 @@
+# Chamada de funcao com lista de argumentos OPCIONAL (producao vazia).
+# A ::= & permite a lista vazia: "f ( )".
+# Terminais: id ( ) ;     Nao-terminais: F A L
+F ::= id ( A )
+A ::= L | &
+L ::= L ; id | id

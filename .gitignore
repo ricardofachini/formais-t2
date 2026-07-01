@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+tabela_slr.json
+tokens_mapeados.txt

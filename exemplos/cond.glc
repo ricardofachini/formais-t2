@@ -1,0 +1,9 @@
+# Mini-linguagem de comandos com estruturas de controle, encerradas por
+# 'end' explicito (o que a mantem SLR, sem o problema do dangling-else).
+# Palavras reservadas: if then end while do (ver cond.pr).
+# Terminais: if then end while do ; := id num   Nao-terminais: C S E
+C ::= C ; S | S
+S ::= id := E
+S ::= if E then C end
+S ::= while E do C end
+E ::= id | num

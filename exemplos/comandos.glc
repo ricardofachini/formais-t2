@@ -1,0 +1,7 @@
+# Bloco de comandos de atribuicao, com palavras reservadas begin/end.
+# Terminais: begin end ; id := +    Nao-terminais: P L C E
+# (P=programa, L=lista de comandos, C=comando, E=expressao)
+P ::= begin L end
+L ::= L ; C | C
+C ::= id := E
+E ::= E + id | id

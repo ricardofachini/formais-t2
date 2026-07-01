@@ -1,0 +1,5 @@
+# Sentenca com erro: falta o 'end' final em "begin x := y".
+<begin,id>
+<x,id>
+<:=,:=>
+<y,id>

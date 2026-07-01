@@ -1,0 +1,5 @@
+# Sentenca com erro sintatico: "x + + y" (dois operadores seguidos).
+<x,id>
+<+,+>
+<+,+>
+<y,id>

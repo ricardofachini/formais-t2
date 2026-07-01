@@ -1,0 +1,5 @@
+# Gramatica de expressoes aritmeticas (exemplo classico SLR do livro do Aho).
+# Terminais: + * ( ) id     Nao-terminais: E T F
+E ::= E + T | T
+T ::= T * F | F
+F ::= ( E ) | id

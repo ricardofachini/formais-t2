@@ -1,0 +1,6 @@
+# "f ( a ; )" - separador ';' sem argumento depois (erro sintatico).
+<f,id>
+<(,(>
+<a,id>
+<;,;>
+<),)>

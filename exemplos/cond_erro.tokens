@@ -1,0 +1,7 @@
+# "if i then j := 2" - falta o 'end' que fecha o if (erro sintatico).
+<if,id>
+<i,id>
+<then,id>
+<j,id>
+<:=,:=>
+<2,num>

@@ -1,0 +1,4 @@
+# "f ( )" - lista de argumentos vazia; exercita a producao A ::= & (compila).
+<f,id>
+<(,(>
+<),)>
